@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+
+# Report PDFs are large, keep them local
+*.pdf
+
+# macOS
+.DS_Store
