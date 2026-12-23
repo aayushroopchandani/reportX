@@ -33,18 +33,19 @@ The numbers here are the boxes of the pipeline, not the build steps below.
 - **Learn:** what a PDF really stores: characters at positions, usually with no "table" inside.
 - **Done when:** we can list every word on the page with its position.
 
-### [ ] Step 2: Rebuild one table
-- **Build:** turn page 302 into a Markdown table in two ways: our own small version using word positions, and Docling.
+### [x] Step 2: Rebuild one table
+- **Build:** turn page 302 into a Markdown table with our own small version using word positions, then with ready-made tools.
 - **Learn:** how rows and columns come from positions (same row = same distance from the top, same number column = same right edge), and what a ready-made tool does for us.
-- **Done when:** both versions give a Markdown table for page 302, with its title, unit and source page.
+- **Done when:** our version gives a Markdown table for page 302, with its title, unit and source page, and we have picked a tool.
+- **Decision:** Camelot (`stream` mode) is the main table tool, and Docling is the backup for pages that fail our checks. On 80 known values across pages 209, 210, 301 and 302, Camelot got 80 and Docling's best setting got 68.
 
 ### [ ] Step 3: Score it
-- **Build:** a script that compares both versions with the correct values in section 7 of the handoff. Keep the better one.
-- **Learn:** evaluation, like a test set in ML, and choosing a tool by its score.
-- **Done when:** both versions have a score, and the one we keep matches every known value for page 302, including the five that PyMuPDF4LLM damaged.
+- **Build:** a script that compares Camelot's tables with the correct values in `tests/known_values.json` (taken from section 7 of the handoff).
+- **Learn:** evaluation, like a test set in ML, and checking that the test itself works.
+- **Done when:** every known row on pages 301 and 302 matches, including the five values on page 302 that PyMuPDF4LLM damaged, and the script catches a number we break on purpose.
 
 ### [ ] Step 4: Find the important pages
-- **Build:** label all 430 pages (company, standalone or consolidated, statement, unit), then run step 2 on the ones that matter.
+- **Build:** label all 430 pages (company, standalone or consolidated, statement, unit), then run Camelot on the ones that matter. Camelot also makes fake tables out of plain text pages, so this step has to filter them out.
 - **Learn:** classification, precision and recall.
 - **Done when:** the page map in section 7 is reproduced automatically, and the main statements match their known values.
 
@@ -54,7 +55,7 @@ The numbers here are the boxes of the pipeline, not the build steps below.
 - **Done when:** it is scored on pages we labelled by hand, and every digit it returns is in the PDF text.
 
 ### [ ] Step 6: Checks and retry loop
-- **Build:** number and accounting checks, a retry for failures, and the final Markdown file, connected with LangGraph.
+- **Build:** number and accounting checks, a retry with Docling for pages that fail, and the final Markdown file, connected with LangGraph.
 - **Learn:** LangGraph and agent design.
 - **Done when:** all 9 damaged figures in section 3 are flagged, no correct value is (including `-` for nil), and one run turns the PDF into one Markdown file.
 

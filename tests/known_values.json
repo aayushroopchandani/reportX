@@ -1,0 +1,29 @@
+{
+  "302": {
+    "Revenue from operations": ["23,407.56", "18,870.35"],
+    "Other income": ["1,486.53", "1,304.90"],
+    "Total Income": ["24,894.09", "20,175.25"],
+    "Total expenses": ["18,534.39", "14,941.99"],
+    "Share of profit of joint venture (VE Commercial Vehicles Limited)": ["797.81", "699.81"],
+    "Profit before exceptional item and tax": ["7,157.51", "5,933.07"],
+    "Exceptional item": ["(55.45)", "-"],
+    "Profit before tax": ["7,102.06", "5,933.07"],
+    "Total tax expense": ["1,586.83", "1,198.63"],
+    "Profit for the year": ["5,515.23", "4,734.44"],
+    "Other comprehensive income / (expense) for the year, net of tax": ["118.65", "(230.32)"],
+    "Total comprehensive income for the year, net of tax": ["5,633.88", "4,504.12"],
+    "(a) Basic": ["201.09", "172.76"],
+    "(b) Diluted": ["200.73", "172.37"]
+  },
+  "301": {
+    "Total non-current assets": ["22,609.31", "20,220.25"],
+    "Total current assets": ["9,554.25", "6,954.16"],
+    "Total assets": ["32,163.56", "27,174.41"],
+    "(a) Equity share capital": ["27.43", "27.42"],
+    "(b) Other equity": ["25,072.72", "21,269.07"],
+    "Total equity": ["25,100.15", "21,296.49"],
+    "Total non-current liabilities": ["2,039.43", "1,612.14"],
+    "Total current liabilities": ["5,023.98", "4,265.78"],
+    "Total liabilities": ["7,063.41", "5,877.92"]
+  }
+}
