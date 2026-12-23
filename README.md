@@ -1,6 +1,6 @@
 # reportX
 
-**Turn long PDF reports into clean Markdown: the key facts as text, the numbers as tables.**
+**AI agent that turns massive financial reports into clean, structured Markdown, with every number checked against the source PDF and traced to its page.**
 
 > **Status:** early design. There is no working code yet; this README describes what is being built.
 
