@@ -1,22 +1,21 @@
 # reportX
 
-**AI agent that turns massive financial reports into clean, structured Markdown, with every number checked against the source PDF and traced to its page.**
+**AI data extractor agent for massive reports. Give it a 400-page PDF: it finds the data that matters, rebuilds the tables, turns numbers buried in paragraphs into new ones, and checks every figure against the source.**
+
+Reports hide their most important data in two places: tables that break when you convert them, and paragraphs nobody turns into tables. reportX goes after both.
+
+- **Tables** are extracted with their title, unit, source page and a description of what they show.
+- **Numbers in text** become new tables wherever they fit together.
+- **Key facts** that don't fit a table are kept as clear notes.
+- **Every figure** is checked against the original PDF. If it can't be confirmed, it's flagged, never guessed.
+
+The result is one clean Markdown file with the data that matters from the whole report.
 
 > **Status:** early design. There is no working code yet; this README describes what is being built.
 
 ## Why
 
 Annual, audit and business reports run to hundreds of pages, and the numbers that matter are scattered across tables and paragraphs. General PDF converters help, but they can break tables apart or silently change a figure: in one test, `5,633.88` came out as `563388` with no error.
-
-reportX aims to extract the important data and to flag any number it can't confirm.
-
-## What it will do
-
-- **Extract tables** as Markdown tables, each with a title, unit, source page and short description.
-- **Build tables from text** when a paragraph contains numbers that belong in one.
-- **Keep important text** as notes when it doesn't fit a table.
-- **Check the numbers** against the text of the original PDF, and flag mismatches instead of guessing.
-- **Handle large reports** without sending every page to an LLM.
 
 ## Example output
 
