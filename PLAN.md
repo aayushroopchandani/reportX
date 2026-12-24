@@ -99,6 +99,7 @@ Important means the main statements, any page strongly linked to them (key notes
   2. If a page has no heading, use its first 300 characters.
   3. Give each heading a start and an end (where the next heading begins), so we know which text belongs to it.
   4. Keep repeated headings with their page numbers, because the standalone and consolidated reports use the same ones.
+- **Headings status: built** (`reportx/headings.py`, run with `steps/step4_headings.py`). On 18 random dev pages it finds 55 of 56 headings, and 83% of what it picks is right. Pages it had never seen scored lower (46 of 56 before fixes), so expect about that on new reports.
 - **To test:** whether the headings can also replace the first 300 characters for page labels. Then one LLM call does both jobs.
 - **Learn:** ranking with a graph, classification, precision and recall.
 - **Done when:** the page map in section 7 is reproduced automatically, the main statements match their known values, and it also finds the important pages in the other two dev reports.

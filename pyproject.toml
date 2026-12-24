@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reportx"
+version = "0.1.0"
+description = "Finds and extracts the data that matters from long PDF reports"
+requires-python = ">=3.10"
+dependencies = [
+    "camelot-py",
+    "docling",
+    "pdfplumber",
+    "pypdfium2>=5",
+]
+
+[tool.setuptools]
+packages = ["reportx"]

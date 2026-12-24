@@ -1,0 +1,27 @@
+{
+  "about": "Headings on 18 random dev pages, labelled by Claude from page pictures before looking at the detector's results for them. A heading stands on its own line and names the text or table below it. Not counted: column names, table rows, and bold words that start a sentence. 'optional' lines are borderline, so finding them is neither right nor wrong.",
+  "Eicher Motors": {
+    "61": {"headings": ["CKD UNITS: THE ENGINE OF GLOBAL AMBITION", "GLOBAL REGULATORY READINESS & COMPLIANCE INFRASTRUCTURE", "Global recognition in manufacturing", "J.D. POWER", "SCALING MANUFACTURING FOR THE NEXT"]},
+    "130": {"headings": ["10. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your company to reduce usage of hazardous and toxic chemicals in your products and processes and the practices adopted to manage such wastes.", "11. If the entity has operations / offices in / around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones, etc.) where environmental approvals / clearances are required, please specify details in the following format:", "12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year:", "13. Is the entity compliant with the applicable environmental law / regulations / guidelines in India, such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment Protection Act and rules thereunder (Y / N). If not, provide details of all such non-compliances, in the following format:", "LEADERSHIP INDICATORS", "1. Water withdrawal, consumption, and discharge in areas of water stress (in kilolitres):", "For each facility / plant located in areas of water stress, provide the following information:"]},
+    "164": {"headings": ["(e) CSR amount spent or unspent for the Financial Year:", "(f) Excess amount for set-off, if any:"]},
+    "258": {"headings": ["Impairment of non-financial assets", "Equity investments designated at FVTOCI", "40. RESEARCH AND DEVELOPMENT COSTS:", "41. CONTINGENT LIABILITIES NOT PROVIDED FOR :"], "optional": ["NOTES", "FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS FOR THE YEAR ENDED MARCH 31, 2026"]},
+    "263": {"headings": ["Provident fund :", "The principal assumptions used for the purposes of the actuarial valuations were as follows :-", "Amounts recognized in statement of profit and loss in respect of these defined benefit plans are as follows:"], "optional": ["NOTES", "FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS FOR THE YEAR ENDED MARCH 31, 2026"]},
+    "410": {"headings": ["EXPLANATORY STATEMENT PURSUANT TO SECTION 102 OF THE COMPANIES ACT, 2013", "Item no. 4 & 5: Appointment of Mr. Vinod Kumar Aggarwal as Executive Vice Chairman and payment of remuneration"]}
+  },
+  "HDFC Bank": {
+    "106": {"headings": ["LIQUIDITY RISK", "Mitigation", "Strategies", "Capitals Impacted", "REPUTATION RISK", "Mitigation", "Strategies", "Capitals Impacted"]},
+    "203": {"headings": ["IMPACT STORY", "SKILL TRAINING: BUILDING AN INCLUSIVE FUTURE WORKFORCE-RAJASTHAN"], "optional": ["SOCIAL – COMMUNITY"]},
+    "229": {"headings": ["NATION BUILDING", "PARTNERING INDIA’S GROWTH JOURNEY", "COLLECTING REVENUES FOR CENTRAL AND STATE GOVERNMENTS", "ACCELERATING DIGITALISATION OF LOCAL ADMINISTRATION"]},
+    "334": {"headings": ["For resolution(s) as specified in the Postal Ballot Notice dated July 19, 2025", "For resolution(s) as specified in the Postal Ballot Notice dated February 03, 2026", "For resolution(s) as specified in the Postal Ballot Notice dated March 26, 2026", "Disclosures", "Material Subsidiary", "Basis of Preparation of financial statements"]},
+    "570": {"headings": ["Note:", "Leadership Indicators", "1. Awareness programmes conducted for value chain partners on any of the principles during the financial year"]},
+    "616": {"headings": ["PURSUANT TO THE ISSUE OF BONUS SHARES", "Initiatives undertaken by the Bank to reduce the quantum of unclaimed equity shares:", "DIVIDEND", "(i) Receipt of Dividends through Electronic mode"]}
+  },
+  "CAG Report 6 of 2025": {
+    "99": {"headings": []},
+    "124": {"headings": ["Table 3.30: CPSEs where required information not reviewed by the Audit Committee"]},
+    "216": {"headings": ["(v) Under-utilisation of installed capacity:", "Table 6.10: Capacity utilisation of weaving and spinning during the period 2016-22", "Chart 6.1: Average Spinning Capacity utilisation of operational mills"]},
+    "281": {"headings": []},
+    "294": {"headings": []},
+    "402": {"headings": ["Annexure-XXXII (Refer Para No.5.11)", "Status of monitoring of CSR activities"], "optional": ["Monthly Monitoring", "Bi-monthly/Quarterly Monitoring", "Half Yearly Monitoring"]}
+  }
+}
