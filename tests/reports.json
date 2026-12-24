@@ -1,0 +1,26 @@
+{
+  "dev": [
+    {"name": "Eicher Motors", "type": "annual report, manufacturing", "pages": 430,
+     "file": "sample_reports/FY2025-26_Annual_Report.pdf", "source": null},
+    {"name": "HDFC Bank", "type": "annual report, bank", "pages": 629,
+     "file": "sample_reports/dev/hdfc_bank/hdfc-bank-annual-report-2025-26.pdf",
+     "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2025-26/reports/HDFC_Bank_IR26.pdf"},
+    {"name": "CAG Report 6 of 2025", "type": "government audit report", "pages": 426,
+     "file": "sample_reports/dev/cag_audit/cag-report-6-of-2025.pdf",
+     "source": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/English-Report--6-of-2025-0687f2e1d872c21.99418020.pdf"}
+  ],
+  "test": [
+    {"name": "Wipro", "type": "annual report, IT services", "pages": 548,
+     "file": "sample_reports/test/wipro/wipro-annual-report-2025-26.pdf",
+     "source": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/Integrated-annual-report-2025-26.pdf"},
+    {"name": "Novo Nordisk", "type": "annual report, pharma (Denmark)", "pages": 137,
+     "file": "sample_reports/test/novo_nordisk/novo-nordisk-annual-report-2025.pdf",
+     "source": "https://annualreport.novonordisk.com/2025/_assets/downloads/novo-nordisk-annual-report-2025.pdf"},
+    {"name": "Berkshire Hathaway", "type": "annual report, US company", "pages": 154,
+     "file": "sample_reports/test/berkshire/berkshire-annual-report-2025.pdf",
+     "source": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"},
+    {"name": "Economic Survey of India", "type": "government economic report", "pages": 740,
+     "file": "sample_reports/test/economic_survey/economic-survey-2025-26.pdf",
+     "source": "https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"}
+  ]
+}
