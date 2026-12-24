@@ -65,7 +65,7 @@ One report can't tell us if the tool works on others, so we split by report. The
 - **Done when:** our version gives a Markdown table for page 302, with its title, unit and source page, and we have picked a tool.
 - **First decision (changed in step 3b):** Camelot (`stream` mode) as the main table tool. On 80 known values from four Eicher pages, Camelot got 80 and Docling's best setting got 68.
 
-### [ ] Step 3: Score it
+### [x] Step 3: Score it
 - **Build:** a script that compares Camelot's tables with the correct values in `tests/known_values.json` (taken from section 7 of the handoff).
 - **Learn:** evaluation, like a test set in ML, and checking that the test itself works.
 - **Done when:** every known row on pages 301 and 302 matches, including the five values on page 302 that PyMuPDF4LLM damaged, and the script catches a number we break on purpose.
